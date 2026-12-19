@@ -21,6 +21,6 @@ A single-file browser study tracker (`index.html`) that works with no login, no 
 - HTML5, CSS3, Vanilla JavaScript, `localStorage`, built-in `<canvas>` rendering (no external APIs)
 
 ## Screenshots
-- screenshots/dashboard.png
-- screenshots/charts.png
-- screenshots/history.png
+- dashboard.png
+- studysession.png
+- charthistory.png
