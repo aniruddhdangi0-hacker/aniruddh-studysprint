@@ -3,7 +3,7 @@
 A single-file browser study tracker (`index.html`) that works with no login, no password, and no backend server. All user data stays in browser `localStorage` (including clear-view and restore-last-saved snapshots).
 
 ## Live App
-- - URL: [Open StudySprint][https://aniruddhdangi0-hacker.github.io/aniruddh-studysprint/]
+- - URL: [Open StudySprint]https://aniruddhdangi0-hacker.github.io/aniruddh-studysprint/
 - Tested in private/incognito window; kept live through December 27, 2026.
 
 ## Features
